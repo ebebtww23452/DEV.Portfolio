@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MR.Zain Portfolio | Expert Web Developer</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #050816;
+            color: white;
+            scroll-behavior: smooth;
+        }
+
+        /* Glassmorphism Effect */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .glass-card:hover {
+            border-color: #6366f1;
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        /* Shining Button Animation */
+        .glowing-btn {
+            position: relative;
+            overflow: hidden;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .glowing-btn::after {
+            content: '';
+            position: absolute;
+            top: -50%; left: -60%;
+            width: 20%; height: 200%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: rotate(30deg);
+            transition: 0.7s;
+        }
+
+        .glowing-btn:hover::after {
+            left: 120%;
+        }
+
+        /* VIP Icon Glow */
+        .vip-icon {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #6366f1, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(99, 102, 241, 0.3));
+        }
+
+        /* Gradient Text */
+        .text-gradient {
+            background: linear-gradient(to right, #6366f1, #a855f7, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Scroll Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Project Card Image Zoom */
+        .project-img {
+            transition: transform 0.6s ease;
+        }
+        .glass-card:hover .project-img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <nav id="navbar" class="fixed top-0 w-full z-50 py-6 transition-all duration-300 px-6">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter uppercase">
+                MR.<span class="text-indigo-500">Zain</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-semibold text-sm uppercase tracking-widest">
+                <a href="#home" class="hover:text-indigo-400 transition-colors">Home</a>
+                <a href="#about" class="hover:text-indigo-400 transition-colors">About</a>
+                <a href="#services" class="hover:text-indigo-400 transition-colors">Services</a>
+                <a href="#portfolio" class="hover:text-indigo-400 transition-colors">Portfolio</a>
+                <a href="#contact" class="hover:text-indigo-400 transition-colors">Contact</a>
+            </div>
+            <a href="https://wa.me/03150265629" class="glowing-btn bg-indigo-600 px-7 py-3 rounded-full font-bold shadow-lg text-sm">WHATSAPP</a>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex items-center justify-center pt-20 relative px-6 text-center">
+        <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-indigo-600/20 rounded-full blur-[120px]"></div>
+        <div class="z-10">
+            <h4 class="text-indigo-400 font-bold tracking-[0.3em] mb-4 uppercase text-sm">Frontend Architect</h4>
+            <h1 class="text-5xl md:text-8xl font-black mb-6 leading-tight">
+                Modern Digital <br> <span class="text-gradient">Masterpieces</span>
+            </h1>
+            <p class="max-w-xl mx-auto text-gray-400 text-lg mb-10">
+                Specializing in building ultra-professional, fully responsive, and cinematic web interfaces for global brands.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#portfolio" class="glowing-btn bg-white text-black px-10 py-4 rounded-2xl font-extrabold shadow-xl">VIEW MY WORK</a>
+                <a href="#contact" class="px-10 py-4 border border-white/10 rounded-2xl font-bold hover:bg-white/5 transition-all">GET IN TOUCH</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-32 bg-[#0a0f1d]/50 px-6">
+        <div class="container mx-auto grid md:grid-cols-2 gap-20 items-center">
+            <div class="reveal">
+                <h2 class="text-4xl font-black mb-8">Creative Mind. <br><span class="text-indigo-500">Technical Expert.</span></h2>
+                <p class="text-gray-400 leading-relaxed text-lg mb-8">
+                    I am Muhammad Zain, a dedicated Web Developer with a passion for clean code and futuristic UI. I don't just build websites; I build experiences that capture attention and drive results.
+                </p>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="glass-card p-6 border-white/5">
+                        <i class="fa-solid fa-code vip-icon mb-4"></i>
+                        <h3 class="text-xl font-bold">100%</h3>
+                        <p class="text-gray-500 text-sm">Clean Coding</p>
+                    </div>
+                    <div class="glass-card p-6 border-white/5">
+                        <i class="fa-solid fa-bolt vip-icon mb-4"></i>
+                        <h3 class="text-xl font-bold">Fast</h3>
+                        <p class="text-gray-500 text-sm">Optimization</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="reveal space-y-8">
+                <div>
+                    <div class="flex justify-between mb-3 font-bold uppercase text-xs tracking-widest">
+                        <span>React / Frontend</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="h-2 bg-white/5 rounded-full overflow-hidden">
+                        <div class="h-full bg-indigo-600 rounded-full" style="width: 95%"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between mb-3 font-bold uppercase text-xs tracking-widest">
+                        <span>UI/UX & Branding</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="h-2 bg-white/5 rounded-full overflow-hidden">
+                        <div class="h-full bg-purple-600 rounded-full" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between mb-3 font-bold uppercase text-xs tracking-widest">
+                        <span>Responsive Design</span>
+                        <span>98%</span>
+                    </div>
+                    <div class="h-2 bg-white/5 rounded-full overflow-hidden">
+                        <div class="h-full bg-pink-600 rounded-full" style="width: 98%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-32 px-6">
+        <div class="container mx-auto">
+            <div class="text-center mb-20 reveal">
+                <h2 class="text-4xl font-black mb-4">My <span class="text-indigo-500">Expertise</span></h2>
+                <p class="text-gray-400 uppercase tracking-widest text-xs">High-end solutions for high-end clients</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-10 text-center reveal">
+                    <i class="fa-solid fa-layer-group vip-icon mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">UI Components</h3>
+                    <p class="text-gray-500">Reusable, high-performance components with stunning animations.</p>
+                </div>
+                <div class="glass-card p-10 text-center reveal">
+                    <i class="fa-solid fa-laptop-code vip-icon mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Web Development</h3>
+                    <p class="text-gray-500">Full frontend architecture using the latest modern frameworks.</p>
+                </div>
+                <div class="glass-card p-10 text-center reveal">
+                    <i class="fa-solid fa-mobile-screen vip-icon mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Responsive Design</h3>
+                    <p class="text-gray-500">Pixel-perfect layouts that look amazing on every device.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-32 bg-[#0a0f1d]/50 px-6">
+        <div class="container mx-auto">
+            <div class="text-center mb-20 reveal">
+                <h2 class="text-4xl font-black mb-4">Featured <span class="text-gradient">Projects</span></h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="glass-card overflow-hidden reveal group">
+                    <div class="h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=1000" class="project-img w-full h-full object-cover">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-2xl font-bold mb-3">Social Media Template</h3>
+                        <p class="text-gray-500 mb-6">A fully functional social media UI dashboard with interactive features.</p>
+                        <a href="https://ebebtww23452.github.io/social-media/" target="_blank" class="text-indigo-400 font-bold hover:underline">VISIT PROJECT <i class="fa-solid fa-arrow-up-right-from-square ml-2"></i></a>
+                    </div>
+                </div>
+                <div class="glass-card overflow-hidden reveal group">
+                    <div class="h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1000" class="project-img w-full h-full object-cover">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-2xl font-bold mb-3">Zarqo Media Website</h3>
+                        <p class="text-gray-500 mb-6">Corporate agency website featuring modern sections and animations.</p>
+                        <a href="https://zarqomedia.github.io/Zarqomedia.online/index.html" target="_blank" class="text-indigo-400 font-bold hover:underline">VISIT PROJECT <i class="fa-solid fa-arrow-up-right-from-square ml-2"></i></a>
+                    </div>
+                </div>
+                <div class="glass-card overflow-hidden reveal group">
+                    <div class="h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&q=80&w=1000" class="project-img w-full h-full object-cover">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-2xl font-bold mb-3">Raza Leather Wallet</h3>
+                        <p class="text-gray-500 mb-6">Premium e-commerce landing page for high-quality leather goods.</p>
+                        <a href="https://raza-789.github.io/Raza-Leather-Wallet-/" target="_blank" class="text-indigo-400 font-bold hover:underline">VISIT PROJECT <i class="fa-solid fa-arrow-up-right-from-square ml-2"></i></a>
+                    </div>
+                </div>
+                <div class="glass-card overflow-hidden reveal group">
+                    <div class="h-72 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=1000" class="project-img w-full h-full object-cover">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-2xl font-bold mb-3">Personal Portfolio</h3>
+                        <p class="text-gray-500 mb-6">Sleek, dark-themed personal portfolio for professional developers.</p>
+                        <a href="https://ebebtww23452.github.io/portfolio/" target="_blank" class="text-indigo-400 font-bold hover:underline">VISIT PROJECT <i class="fa-solid fa-arrow-up-right-from-square ml-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 px-6">
+        <div class="container mx-auto max-w-4xl">
+            <div class="glass-card p-10 md:p-20 text-center reveal">
+                <h2 class="text-4xl font-black mb-6">Let's <span class="text-gradient">Collaborate</span></h2>
+                <p class="text-gray-400 mb-12 uppercase tracking-widest text-xs">Ready to start your next big project?</p>
+                
+                <form action="https://formsubmit.co/tkorkor15@gmail.com" method="POST" class="grid grid-cols-1 gap-6 text-left">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <input type="text" name="name" placeholder="Your Name" required class="bg-white/5 border border-white/10 p-5 rounded-2xl focus:border-indigo-500 focus:outline-none transition-all">
+                        <input type="email" name="email" placeholder="Your Email" required class="bg-white/5 border border-white/10 p-5 rounded-2xl focus:border-indigo-500 focus:outline-none transition-all">
+                    </div>
+                    <textarea name="message" rows="5" placeholder="Tell me about your project..." required class="bg-white/5 border border-white/10 p-5 rounded-2xl focus:border-indigo-500 focus:outline-none transition-all"></textarea>
+                    <button type="submit" class="glowing-btn bg-indigo-600 p-5 rounded-2xl font-black text-lg shadow-xl uppercase">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-16 border-t border-white/5 bg-[#050816] px-6">
+        <div class="container mx-auto text-center">
+            <div class="flex justify-center space-x-10 mb-10">
+                <a href="https://wa.me/03150265629" target="_blank" class="text-4xl text-green-500 hover:scale-125 transition-transform"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#" class="text-3xl text-gray-500 hover:text-indigo-400"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="text-3xl text-gray-500 hover:text-indigo-400"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="text-3xl text-gray-500 hover:text-indigo-400"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <p class="text-gray-600 font-semibold tracking-widest text-sm uppercase">&copy; 2026 MR.Zain Portfolio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-[#050816]/90', 'backdrop-blur-xl', 'py-4', 'shadow-2xl');
+            } else {
+                nav.classList.remove('bg-[#050816]/90', 'backdrop-blur-xl', 'py-4', 'shadow-2xl');
+            }
+        });
+
+        // Scroll Reveal Animation logic
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        // Trigger once on load
+        reveal();
+    </script>
+</body>
+</html>
